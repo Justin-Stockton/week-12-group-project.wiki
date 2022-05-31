@@ -16,11 +16,11 @@ Log in process
             Then I will be redirected to the homepage at the / route.
             Given that I am a logged-in user
 
-        When I refresh the homepage at the / route
+        When I refresh the homepage at the / route,
         Then I will still be logged in
 
         Given that I am a logged-out user
-        When I try to navigate to the homepage at the / route
+        When I try to navigate to the homepage at the / route,
             Then I will be redirected to the /login route
 
 Account creation process
