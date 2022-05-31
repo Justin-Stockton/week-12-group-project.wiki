@@ -1,5 +1,8 @@
 Log in process
 
+    Given that I have not created an account
+            Then there will be a link/button to re-route to the /new-user account creation form
+
     Given that I'm a logged-out user and when I'm on the /login route,
             Then there will be a login form with an email and password field and a "Login" button to submit the form.
 
