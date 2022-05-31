@@ -1,15 +1,15 @@
 Log in process
 
-    Given that I'm a logged-out user and when I'm on the /login route
+    Given that I'm a logged-out user and when I'm on the /login route,
             Then there will be a login form with an email and password field and a "Login" button to submit the form.
 
         When I try to fill out the form with an invalid email and password combination and press Enter or press the "Login" button,
             Then at the top of the form, I will see a red message "Invalid Login :( please try again."
 
-        When I try to fill out the form with an email that doesn't exist in the system and press Enter or press the "Login" button
+        When I try to fill out the form with an email that doesn't exist in the system and press Enter or press the "Login" button,
             Then at the top of the form, I will see a red message "Invalid Login :( please try again."
 
-        When I try to fill out the form with a valid email and password and press press Enter or press the "Login" button
+        When I try to fill out the form with a valid email and password and press press Enter or press the "Login" button,
             Then I will be redirected to the homepage at the / route.
             Given that I am a logged-in user
 
