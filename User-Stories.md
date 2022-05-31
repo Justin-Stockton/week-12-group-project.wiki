@@ -30,6 +30,9 @@ Account creation process
 
         When I try to create an account with an email that is already in use
             Then at the top of the form, I will see a message appear that says This email has already been used :( please try again!
+         
+        When I have created an account with no errors 
+            Then I will be redirected to the homepage at the / route.
 
 
 
