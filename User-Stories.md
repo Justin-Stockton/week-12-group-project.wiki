@@ -19,7 +19,17 @@ Log in process
         Given that I am a logged-out user
         When I try to navigate to the homepage at the / route
             Then I will be redirected to the /login route
-    
+
+Account creation process
+
+    Given that I have not created an account and when I'm on the /new-user route
+        Then there will be a create account form with an email, username, password, and a submit button for the form.
+
+        When I try to create an account with a username that is already in use
+            Then at the top of the form, I will see a message appear that says This username has already been used :( please try again!
+
+        When I try to create an account with an email that is already in use
+            Then at the top of the form, I will see a message appear that says This email has already been used :( please try again!
 
 
 
