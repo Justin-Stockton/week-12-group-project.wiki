@@ -7,7 +7,7 @@ Log in process
             Then at the top of the form, I will see a red message Invalid Login :( please try again.
 
         When I try to fill out the form with an email that doesn't exist in the system and press Enter or press the "Login" button
-            Then at the top of the form, I will see a red message Invalid Login :( please try again.
+            Then at the top of the form, I will see a red message "Invalid Login :( please try again."
 
         When I try to fill out the form with a valid email and password and press press Enter or press the "Login" button
             Then I will be redirected to the homepage at the / route.
