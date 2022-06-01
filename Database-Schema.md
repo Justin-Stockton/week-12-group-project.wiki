@@ -24,6 +24,14 @@ comment  | text | not null
 userId  | int | not null, foreign key
 gameId  | int | not null, foreign key
 
+## `Reviews`
+Column Name  | Data Type | Details
+------------- | ------------- | -------------
+id  | integer | not null, primary key
+review  | text | not null
+userId  | int | not null, foreign key
+gameId  | int | not null, foreign key
+
 ## `Games`
 Column Name  | Data Type | Details
 ------------- | ------------- | -------------
