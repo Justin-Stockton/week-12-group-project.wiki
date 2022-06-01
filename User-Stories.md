@@ -25,17 +25,17 @@ Log in process
 
 Account creation process
 
-    Given that I have not created an account and when I'm on the /new-user route
+    Given that I have not created an account and when I am on the /new-user route,
         Then there will be a create account form with an email, username, password, and a submit button for the form.
 
-        When I try to create an account with a username that is already in use
-            Then at the top of the form, I will see a message appear that says This username has already been used :( please try again!
+        When I try to create an account with a username that is already in use,
+            Then at the top of the form, I will see a message appear that says "This username has already been used :( please try again!"
 
-        When I try to create an account with an email that is already in use
-            Then at the top of the form, I will see a message appear that says This email has already been used :( please try again!
+        When I try to create an account with an email that is already in use,
+            Then at the top of the form, I will see a message appear that says "This email has already been used :( please try again!"
          
-        When I have created an account with no errors 
-            Then I will be redirected to the homepage at the / route.
+        When I have created an account with no errors,
+            Then I will be redirected to the homepage at the / route and the account will have been created.
 
 
 
