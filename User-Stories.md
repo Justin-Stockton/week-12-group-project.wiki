@@ -52,8 +52,21 @@
       I can log out of my account and be redirected to a page displaying recent questions.
       So that I can easily log out to keep my information secure.
     
-
 # Games
+
+## Game Library
+
+   As a logged-in user, I want to be able to search all games by title, tags, genre in the game library (steam API, limited to some smaller 
+   number).
+
+## Reviews/Comments
+
+    As a logged in user, I want to be able to create a review of a game.
+    When I'm on the /games/game/reviews page:
+    I can write and submit a review for a game.
+    So that others can read and judge if this game should be added to their game library.
+
+## Played Games / Currently Playing / Wanted Games
 
 
     
