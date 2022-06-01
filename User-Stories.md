@@ -35,21 +35,12 @@ Log in process
         When I try to navigate to the homepage at the / route,
             Then I will be redirected to the /login route
 
-Account creation process
+Demo User
 
-    Given that I have not created an account and when I am on the /new-user route,
-        Then there will be a create account form with an email, username, password, and a submit button for the form.
-
-        When I try to create an account with a username that is already in use,
-            Then at the top of the form, I will see a message appear that says "This username has already been used :( please try again!"
-
-        When I try to create an account with an email that is already in use,
-            Then at the top of the form, I will see a message appear that says "This email has already been used :( please try again!"
-         
-        When I have created an account with no errors,
-            Then I will be redirected to the homepage at the / route and the account will have been created.
-
-
-
+      As an unregistered and unauthorized user, I would like an easy to find and clear button on both the /signup and /login pages to allow me 
+      to visit the site as a guest without signing up or logging in.
+      When I'm on either the /signup or /login pages:
+      I can click on a Demo User button to log me in and allow me access as a normal user.
+      So that I can test the site's features and functionality without needing to stop and enter credentials.
     
     
