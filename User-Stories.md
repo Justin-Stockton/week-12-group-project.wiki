@@ -56,15 +56,27 @@
 
 ## Game Library
 
-     As a logged-in user, I want to be able to search all games by title, tags, genre in the game library (steam API, limited to some smaller 
-     number).
+    As a logged-in user, I want to be able to search all games by title, tags, genre in the game library (steam API, limited to some smaller 
+    number).
 
 ## Reviews/Comments
+
+Create a Review
 
     As a logged in user, I want to be able to create a review of a game.
     When I'm on the /games/game/reviews page:
     I can write and submit a review for a game.
     So that others can read and judge if this game should be added to their game library.
+
+View a Review
+
+Edit a Review
+
+Delete a Review
+
+    As a logged in user, I want to be able to delete a review of a game.
+    When I'm on the /games/game/reviews page:
+    I can select a specific review of a game that I previously created and delete it.
 
 ## Played Games / Currently Playing / Wanted Games
 
