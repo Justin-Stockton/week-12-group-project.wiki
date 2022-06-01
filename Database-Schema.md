@@ -9,5 +9,12 @@ id  | integer | not null, primary key
 username  | string | not null, unique
 email  | string | not null, indexed, unique
 
+## `Comments`
+Column Name  | Data Type | Details
+------------- | ------------- | -------------
+id  | integer | not null, primary key
+comment  | text | not null
+userId  | int | not null
+gameId  | int | not null
 
 
