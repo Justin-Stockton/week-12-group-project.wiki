@@ -9,6 +9,14 @@ id  | integer | not null, primary key
 username  | string | not null, unique
 email  | string | not null, indexed, unique
 
+## `Password`
+Column Name  | Data Type | Details
+------------- | ------------- | -------------
+id  | integer | not null, primary key
+Password  | string | not null
+userId  | int | not null
+
+
 ## `Comments`
 Column Name  | Data Type | Details
 ------------- | ------------- | -------------
