@@ -56,8 +56,8 @@
 
 ## Game Library
 
-   As a logged-in user, I want to be able to search all games by title, tags, genre in the game library (steam API, limited to some smaller 
-   number).
+     As a logged-in user, I want to be able to search all games by title, tags, genre in the game library (steam API, limited to some smaller 
+     number).
 
 ## Reviews/Comments
 
