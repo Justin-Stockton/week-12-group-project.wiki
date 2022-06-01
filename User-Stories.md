@@ -10,7 +10,7 @@ Sign Up
      password!).
      So that I can try again without needing to refill forms I entered valid data into.
 
-Log in process
+Log In Process
 
     Given that I have not created an account
             Then there will be a link/button to re-route to the /new-user account creation form
@@ -42,5 +42,12 @@ Demo User
       When I'm on either the /signup or /login pages:
       I can click on a Demo User button to log me in and allow me access as a normal user.
       So that I can test the site's features and functionality without needing to stop and enter credentials.
+
+Log Out Process
+
+As a logged-in user, I want to log out via an easy to find log out button on the navigation bar.
+While on any page of the site:
+I can log out of my account and be redirected to a page displaying recent questions.
+So that I can easily log out to keep my information secure.
     
     
