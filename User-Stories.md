@@ -87,9 +87,13 @@
                  * I will have a drop down to move a game to a desired games rack.
 
 * Read my Games Racks
-          * While I'm on the /gamesRack/:userId page:
-                 * 
+* As a registered and authorized user, I can view a list of games in my games racks so I can easily see the games in my games racks.
+         * While I'm on the /gamesRack/:gamesRackId page:
+                 * I have a list of the games in each games rack.
+
 * Delete my Games Racks
-
-
-    
+* As a registered and authorized user, I can view a list of games in my games racks so I can easily see the games in my games racks.
+         * While I'm on the /gamesRack/:gamesRackId page:
+                 * I have button to delete a game from a games rack.
+                 * There will be a confirmation "Are you sure that you want to delete this game from your games rack?"
+                        * I have a button to cancel the removal of a game from my games rack.
