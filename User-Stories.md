@@ -40,7 +40,7 @@
                         * So that I can easily view/look at/find the games that I want to add to my game rack.
                 * I can search all games for a specific game by title, tag, genre.
                 * I should be able to click a button to add a game to my game rack. (quick add)
-         * While on the /games/:id route:
+         * While on the /games/:gameId route:
                 * We want to be able to see details about the specific game.
                 * We want to see reviews/comments about the specific game.
                 * Button to go back to the main library.
@@ -48,19 +48,19 @@
 
 ## Reviews/Comments
 * Create a Review
+* As a logged in user, I want to be able to create a review of a game so I can voice opinion on the game.
+        * While I'm on the /games/:gameId/reviews page:
+                * I can write and submit a review for a game.
+                         * We need an add review button.
+                         * We need a cancel writing the review button.
+                         * We need a post the review button.
 
-    As a logged in user, I want to be able to create a review of a game.
-    When I'm on the /games/game/reviews page:
-    I can write and submit a review for a game.
-    So that others can read and judge if this game should be added to their game library.
+* Read a Review
+* As a logged in user, I want to be able to view reviews of a game so I can see what the community evaluates the game.
+        * While I'm on the /games/:gameId/reviews page:
+                 * I can browse through all reviews of a game.
 
-View a Review
-
-    As a logged in user, I want to be able to view reviews of a game.
-    When I'm on the /games/game/reviews page:
-    I can select a specific review or browse through all reviews of a game.
-
-Edit a Review
+* Update a Review
 
     As a logged in user, I want to be able to edit my review of a game.
     When I'm on the /games/game/reviews page:
