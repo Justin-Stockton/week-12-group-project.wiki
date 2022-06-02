@@ -1,4 +1,4 @@
-# Welcome to the week-12-group-project wiki!
+# Welcome to the GGs project wiki!
 
 ## [Database Schema](https://github.com/Justin-Stockton/week-12-group-project/wiki/Database-Schema)
    - Schema of the PostgresQL database
