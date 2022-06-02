@@ -1,4 +1,5 @@
 # Welcome to the GGs project wiki!
+   - GGs, a GoodReads clone, is an application that allows users to add games to their game racks, comment/review games, and browse our library of supported games.
 
 ## [Database Schema](https://github.com/Justin-Stockton/week-12-group-project/wiki/Database-Schema)
    - Schema of the PostgresQL database
