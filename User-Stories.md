@@ -38,10 +38,16 @@
         * While on the /games route:
                 * I can scroll a window of all games
                         * So that I can easily view/look at/find the games that I want to add to my game rack.
+                * I can search all games for a specific game by title, tag, genre.
+                * I should be able to click a button to add a game to my game rack. (quick add)
+         * While on the /games/:id route:
+                * We want to be able to see details about the specific game.
+                * We want to see reviews/comments about the specific game.
+                * Button to go back to the main library.
+                * Button to save our game to our game rack.
 
 ## Reviews/Comments
-
-Create a Review
+* Create a Review
 
     As a logged in user, I want to be able to create a review of a game.
     When I'm on the /games/game/reviews page:
