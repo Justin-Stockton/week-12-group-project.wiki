@@ -41,8 +41,8 @@
                 * I can search all games for a specific game by title, tag, genre.
                 * I should be able to click a button to add a game to my game rack. (quick add)
          * While on the /games/:gameId route:
-                * We want to be able to see details about the specific game.
-                * We want to see reviews/comments about the specific game.
+                * I want to be able to see details about the specific game.
+                * I want to see reviews/comments about the specific game.
                 * Button to go back to the main library.
                 * Button to save our game to our game rack.
 
@@ -51,9 +51,9 @@
 * As a logged in user, I want to be able to create a review of a game so I can voice opinion on the game.
         * While I'm on the /games/:gameId/reviews page:
                 * I can write and submit a review for a game.
-                         * We need an add review button.
-                         * We need a cancel writing the review button.
-                         * We need a post the review button.
+                         * I need an add review button.
+                         * I need a cancel writing the review button.
+                         * I need a post the review button.
 
 * Read a Review
 * As a logged in user, I want to be able to view reviews of a game so I can see what the community evaluates the game.
@@ -72,8 +72,24 @@
 * As a logged in user, I want to be able to delete a review of a game I made so that I can hide my shame.
          * While I'm on the /reviews/:reviewId page:
                  * I have button to delete my previous review.
+                 * There will be a confirmation "Are you sure that you want to delete this review?"
+                        * I have a button to cancel my review deletion
 
 ## Played Games / Currently Playing / Wanted Games
+* Create a Games Rack
+* As a registered and authorized user, I can create a games rack so I can store games in the category I want.
+         * While I'm on the /gamesRack page:
+                 * I will have a button to add games racks to my profile.
+
+* Add to Games Rack (Update)
+* As a registered and authorized user, I can update a games rack so I update what is shown in my games rack.
+         * While I'm on the /gamesRack/:gamesRackId page:
+                 * I will have a drop down to move a game to a desired games rack.
+
+* Read my Games Racks
+          * While I'm on the /gamesRack/:userId page:
+                 * 
+* Delete my Games Racks
 
 
     
