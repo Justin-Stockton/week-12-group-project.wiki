@@ -61,16 +61,17 @@
                  * I can browse through all reviews of a game.
 
 * Update a Review
+* As a logged in user, I want to be able to edit my own reviews on games.
+        * While I'm on the /reviews/:reviewId page:
+                 * There is a edit button for me to click
+                        * I will be able to edit my previous review content.
+                        * I will have a button to post my updated content.
+                        * I will have button to cancel the edits that I am making.
 
-    As a logged in user, I want to be able to edit my review of a game.
-    When I'm on the /games/game/reviews page:
-    I can select a specific review of a game that I previously created and edit it.
-
-Delete a Review
-
-    As a logged in user, I want to be able to delete a review of a game.
-    When I'm on the /games/game/reviews page:
-    I can select a specific review of a game that I previously created and delete it.
+* Delete a Review
+* As a logged in user, I want to be able to delete a review of a game I made so that I can hide my shame.
+         * While I'm on the /reviews/:reviewId page:
+                 * I have button to delete my previous review.
 
 ## Played Games / Currently Playing / Wanted Games
 
