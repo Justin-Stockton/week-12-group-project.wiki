@@ -49,7 +49,15 @@ Create a Review
 
 View a Review
 
+    As a logged in user, I want to be able to view reviews of a game.
+    When I'm on the /games/game/reviews page:
+    I can select a specific review or browse through all reviews of a game.
+
 Edit a Review
+
+    As a logged in user, I want to be able to edit my review of a game.
+    When I'm on the /games/game/reviews page:
+    I can select a specific review of a game that I previously created and edit it.
 
 Delete a Review
 
