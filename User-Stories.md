@@ -34,11 +34,11 @@
 # Games
 
 ## Game Library
-* As a logged-in user, I want to be able to search all games by title, tags, genre in the game library so that I can look up games.
-  * While on the /games route:
+* As a logged-in user, I want to be able to search all games by title, tags, and genre in the game library so that I can look up games.
+  * While on the `/games` route:
     * I can scroll a window of all games
       * So that I can easily view/look at/find the games that I want to add to my game rack.
-        * I can search all games for a specific game by title, tag, genre.
+        * I can search all games for a specific game by title, tag, and genre.
         * I should be able to click a button to add a game to my game rack. (quick add)
       * While on the /games/:gameId route:
         * I want to be able to see details about the specific game.
@@ -50,7 +50,7 @@
 
 * Create a Review
 
-  * As a logged in user, I want to be able to create a review of a game so I can voice opinion on the game.
+  * As a logged-in user, I want to be able to create a review of a game so I can voice an opinion on the game.
     * While I'm on the `/games/:gameId/reviews` page:
       * I can write and submit a review for a game.
       * I need an add review button.
@@ -58,22 +58,22 @@
       * I need a post the review button.
 
 * Read a Review
-  * As a logged in user, I want to be able to view reviews of a game so I can see what the community evaluates the game.
+  * As a logged-in user, I want to be able to view reviews of a game so I can see how the community evaluates the game.
     * While I'm on the `/games/:gameId/reviews` page:
       * I can browse through all reviews of a game.
 
 * Update a Review
-    * As a logged in user, I want to be able to edit my own reviews on games.
+    * As a logged-in user, I want to be able to edit my own reviews on games.
       * While I'm on the `/reviews/:reviewId` page:
-        * There is a edit button for me to click
+        * There is an edit button for me to click
         * I will be able to edit my previous review content.
         * I will have a button to post my updated content. 
-        * I will have button to cancel the edits that I am making.
+        * I will have a button to cancel the edits that I am making.
 
 * Delete a Review
-  * As a logged in user, I want to be able to delete a review of a game I made so that I can hide my shame.
+  * As a logged-in user, I want to be able to delete a review of a game I made so that I can hide my shame.
     * While I'm on the `/reviews/:reviewId` page:
-      * I have button to delete my previous review.
+      * I have a button to delete my previous review.
       * There will be a confirmation "Are you sure that you want to delete this review?"
       * I have a button to cancel my review deletion
 
@@ -82,12 +82,12 @@
 * Create a Games Rack
   * As a registered and authorized user, I can create a games rack so I can store games in the category I want.
     * While I'm on the `/gamesRack` page:
-      * I will have a button to add games racks to my profile.
+      * I will have a button to add game racks to my profile.
 
 * Add to Games Rack (Update)
   * As a registered and authorized user, I can update a games rack so I update what is shown in my games rack.
     * While I'm on the `/gamesRack/:gamesRackId` page:
-      * I will have a drop down to move a game to a desired games rack.
+      * I will have a drop-down to move a game to the desired games rack.
 
 * Read my Games Racks
   * As a registered and authorized user, I can view a list of games in my games racks so I can easily see the games in my games racks.
@@ -97,6 +97,6 @@
 * Delete my Games Racks
   * As a registered and authorized user, I can view a list of games in my games racks so I can easily see the games in my games racks.
     * While I'm on the `/gamesRack/:gamesRackId` page:
-      * I have button to delete a game from a games rack.
-      * There will be a confirmation "Are you sure that you want to delete this game from your games rack?"
+      * I have a button to delete a game from a games rack.
+      * There will be a confirmation "Are you sure that you want to delete this game from your game's rack?"
       * I have a button to cancel the removal of a game from my games rack.
