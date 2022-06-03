@@ -36,8 +36,9 @@ This is the route that gives users access to reviews of games.
 
 - `GET /reviews`
 - `GET /reviews/:reviewId`
-- `POST /review/:reviewId`
-
+- `POST /reviews/:reviewId`
+- `POST /reviews/:reviewId/edit`
+- `POST /reviews/:reviewId/delete`
 
 - `GET /gamesRack`
 
@@ -48,3 +49,5 @@ This is the route that gives users access to their different game racks.
 - `GET /gamesRack`
 - `GET /gamesRack/:gamesRackId`
 - `POST /gamesRack/:gamesRackId`
+- `POST /gamesRack/:gamesRackId/edit`
+- `POST /gamesRack/:gamesRackId/delete`
