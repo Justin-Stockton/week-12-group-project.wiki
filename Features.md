@@ -15,35 +15,25 @@ GGs, a Goodreads clone, is a website for users to, keep track of their vast libr
    Logged in Users will be able to update/edit games THEY created
    Logged in users will be able to delete the games they add to the database
 
-## 4. Want to play game rack
-   Logged in Users will be able to add games to their want to play rack
-   Logged in Users will be able to update/edit their want to play rack
-   Logged in users will be able to delete the games from their want to play rack
+## 4. Want to play game rack / currently playing game rack / previously played game rack
+   Logged in Users will be able to add games to their racks
+   Logged in Users will be able to update/edit their racks
+   Logged in users will be able to delete the games from their racks
 
-## 5. Currently playing game rack
-   Logged in Users will be able to add games to their currently playing game rack
-   Logged in Users will be able to update/edit their currently playing game rack
-   Logged in users will be able to delete the games from their currently playing game rack
-
-## 6. Previously played game rack
-   Logged in Users will be able to add games to their previously played game rack
-   Logged in Users will be able to update/edit their previously played game rack
-   Logged in users will be able to delete the games from their previously played game rack
-
-## 7. FauxReviews
+## 5. FauxReviews
    Logged in users can post fauxReviews.
    Logged in users can edit and delete their own fauxReviews.
    All users can view a sampling of the most recent fauxReviews.
 
-## 8. Played status
+## 6. Played status
    Logged in users can view want to play list.
    Logged in users can view hours played per game.
 
-9. FauxTags
+## 7. FauxTags
    Logged in users can add fauxtags to their fauxReviews.
    All users can click on fauxtags to view a list of recent fauxReviews that contain that fauxtag.
 
-## 10. Production README
+## 8. Production README
     Brief explanation of what the app is and does.
     How to start development environment
     Technologies used
