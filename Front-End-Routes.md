@@ -16,3 +16,35 @@ This is the route that displays the log-in and sign-up pages and allows Users to
 - `POST /signup`
 - `POST /logout`
 - `POST /demo`
+
+- `GET /games`
+
+## `/games`
+
+This is the route that gives users access to games and their reviews.
+
+- `GET /games`
+- `GET /games/:gameId`
+- `POST /games/:gameId`
+
+
+- `GET /reviews`
+
+## `/reviews`
+
+This is the route that gives users access to reviews of games.
+
+- `GET /reviews`
+- `GET /reviews/:reviewId`
+- `POST /review/:reviewId`
+
+
+- `GET /gamesRack`
+
+## `/gamesRack`
+
+This is the route that gives users access to their different game racks.
+
+- `GET /gamesRack`
+- `GET /gamesRack/:gamesRackId`
+- `POST /gamesRack/:gamesRackId`
