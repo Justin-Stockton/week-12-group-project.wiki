@@ -51,7 +51,7 @@
 * Create a Review
 
   * As a logged in user, I want to be able to create a review of a game so I can voice opinion on the game.
-    * While I'm on the /games/:gameId/reviews page:
+    * While I'm on the `/games/:gameId/reviews` page:
       * I can write and submit a review for a game.
       * I need an add review button.
       * I need a cancel writing the review button. \* I need a post the review button.
