@@ -66,9 +66,9 @@
     * As a logged-in user, I want to be able to edit my own reviews on games.
       * While I'm on the `/reviews/:reviewId` page:
         * There is an edit button for me to click
-        * I will be able to edit my previous review content.
-        * I will have a button to post my updated content. 
-        * I will have a button to cancel the edits that I am making.
+        * I want to be able to edit my previous review content.
+        * I want to have a button to post my updated content. 
+        * I want to have a button to cancel the edits that I am making.
 
 * Delete a Review
   * As a logged-in user, I want to be able to delete a review of a game I made so that I can hide my shame.
@@ -82,12 +82,12 @@
 * Create a Games Rack
   * As a registered and authorized user, I can create a games rack so I can store games in the category I want.
     * While I'm on the `/gamesRack` page:
-      * I will have a button to add game racks to my profile.
+      * I want to have a button to add game racks to my profile.
 
 * Add to Games Rack (Update)
   * As a registered and authorized user, I can update a games rack so I update what is shown in my games rack.
     * While I'm on the `/gamesRack/:gamesRackId` page:
-      * I will have a drop-down to move a game to the desired games rack.
+      * I want to have a drop-down to move a game to the desired games rack.
 
 * Read my Games Racks
   * As a registered and authorized user, I can view a list of games in my games racks so I can easily see the games in my games racks.
