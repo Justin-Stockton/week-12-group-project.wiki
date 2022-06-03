@@ -27,7 +27,6 @@ This is the route that gives users access to games and their reviews.
 - `GET /games/:gameId`
 - `POST /games/:gameId`
 
-
 - `GET /reviews`
 
 ## `/reviews`
