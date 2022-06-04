@@ -34,11 +34,11 @@ GGs, a Goodreads clone, is a website for users to, keep track of their vast libr
    - All users can click on fauxtags to view a list of recent fauxReviews that contain that fauxtag.
 
 ## 8. Production README
-    - Brief explanation of what the app is and does.
-    - How to start development environment
-    - Technologies used
-    - Link to live site
-    - Link to Wiki docs
-    - Discussion of two features that show off the team's technical abilities
-    - Discussion of both challenges faced and the way the team solved them
-    - Code snippets to highlight the best code
+     - Brief explanation of what the app is and does.
+     - How to start development environment
+     - Technologies used
+     - Link to live site
+     - Link to Wiki docs
+     - Discussion of two features that show off the team's technical abilities
+     - Discussion of both challenges faced and the way the team solved them
+     - Code snippets to highlight the best code
