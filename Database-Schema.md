@@ -16,7 +16,7 @@ id  | integer | not null, primary key
 Password  | string | not null
 userId  | int | not null, foreign key
 
-## `Comments`
+## `Review`
 Column Name  | Data Type | Details
 ------------- | ------------- | -------------
 id  | integer | not null, primary key
