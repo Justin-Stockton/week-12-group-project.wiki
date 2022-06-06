@@ -14,15 +14,15 @@ Column Name  | Data Type | Details
 ------------- | ------------- | -------------
 id  | integer | not null, primary key
 Password  | string | not null
-userId  | int | not null, foreign key
+userId  | integer | not null, foreign key
 
 ## `Review`
 Column Name  | Data Type | Details
 ------------- | ------------- | -------------
 id  | integer | not null, primary key
-comment  | text | not null
-userId  | int | not null, foreign key
-gameId  | int | not null, foreign key
+review  | text | not null
+userId  | integer | not null, foreign key
+gameId  | integer | not null, foreign key
 
 ## `Games`
 Column Name  | Data Type | Details
